@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>Chuyển hướng Shopee</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Nền mờ */
+.overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 999;
+}
+
+/* Khung banner */
+.banner {
+    position: relative;
+    background: white;
+    padding: 20px;
+    max-width: 400px;
+    width: 90%;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Nút X */
+.close-btn {
+    position: absolute;
+    top: 10px; right: 15px;
+    font-size: 20px;
+    cursor: pointer;
+    color: #666;
+}
+.close-btn:hover {
+    color: red;
+}
+.banner img {
+    max-width: 100%;
+    border-radius: 10px;
+}
+</style>
+</head>
+<body>
+
+<!-- Popup -->
+<div class="overlay" id="popup">
+    <div class="banner">
+        <span class="close-btn" id="closePopup">&times;</span>
+        <h3>Ưu đãi Shopee dành cho bạn!</h3>
+        <a href="https://s.shopee.vn/AA6rz9GJwm" target="_blank">
+            <img src="https://cf.shopee.vn/file/vn-11134258-7ra0g-m7uqe24brygj5f" alt="Shopee Banner">
+        </a>
+        <p>Bấm X để sang Shopee nhận ưu đãi</p>
+    </div>
+</div>
+
+<script>
+document.getElementById("closePopup").onclick = function() {
+    window.location.href = "https://s.shopee.vn/AA6rz9GJwm";
+}
+</script>
+
+</body>
+</html>
